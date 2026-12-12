@@ -1,0 +1,71 @@
+/* navbar start */
+.head{
+    background:linear-gradient(skyblue,lightgreen);
+}
+.firstpara{
+display: inline;
+color: white;
+padding: 0px;
+padding-left: 80px;
+text-align: left;
+}
+.secondpara{
+    display: inline;
+    color: white;
+    padding-left:50% ;
+}
+#navbar{
+    width: 100%;
+    height: 80px;
+}
+.nav-logo{
+    padding-left: 20px;
+    float: left;
+}
+.link{
+    height: 80px;
+    padding-top: 25px;
+    background:linear-gradient(white,skyblue)
+}
+ul li {
+  display: inline;
+  
+}
+ul li a {
+  color:navy;
+  text-decoration: none;
+  margin-left: 25px;
+}
+a:hover{
+    color:black;
+    text-decoration: 2px solid underline;
+}
+/* navbar end */
+/* start slider */
+.slide-btn1{
+    font-size: 15px;
+    background-color: aqua;
+    border-radius:10px;
+    height: 50px;
+    border: none;
+    color: black;
+    margin-right: 400px;
+}
+.slide-btn1:hover{
+    background-color: rgb(59, 199, 199);
+}
+.slide-btn2{
+    margin-top: 10px;
+    font-size: 15px;
+    border-radius:10px;
+    height: 50px;
+    border: 1px solid white;
+    color: white;
+    margin-right: 395px;
+    background-color: transparent;
+}
+.slide-btn2:hover{
+    background-color: white;
+    color: black;
+}
+/* end slider */
