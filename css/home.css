@@ -69,3 +69,9 @@ a:hover{
     color: black;
 }
 /* end slider */
+.card:hover{
+    transition: 2s;
+    transform: scale(1.1);
+    cursor: pointer;
+    border: 1px solid black;
+}
