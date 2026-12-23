@@ -1,6 +1,8 @@
+
 /* navbar start */
 .head{
-    background:linear-gradient(skyblue,lightgreen);
+    width: 100%;
+    background-color:rgb(1, 1, 46);;
 }
 .firstpara{
 display: inline;
@@ -14,41 +16,15 @@ text-align: left;
     color: white;
     padding-left:50% ;
 }
-#navbar{
-    width: 100%;
-    height: 80px;
-}
-.nav-logo{
-    padding-left: 20px;
-    float: left;
-}
-.link{
-    height: 80px;
-    padding-top: 25px;
-    background:linear-gradient(white,skyblue)
-}
-ul li {
-  display: inline;
-  
-}
-ul li a {
-  color:navy;
-  text-decoration: none;
-  margin-left: 25px;
-}
-a:hover{
-    color:black;
-    text-decoration: 2px solid underline;
-}
 /* navbar end */
 /* start slider */
 .slide-btn1{
     font-size: 15px;
-    background-color: aqua;
+    background-color:rgb(8, 8, 97) ;
     border-radius:10px;
     height: 50px;
     border: none;
-    color: black;
+    color: white;
     margin-right: 400px;
 }
 .slide-btn1:hover{
@@ -69,9 +45,118 @@ a:hover{
     color: black;
 }
 /* end slider */
-.card:hover{
-    transition: 2s;
-    transform: scale(1.1);
+.cards{
     cursor: pointer;
-    border: 1px solid black;
 }
+.cards:hover{
+    transform: scale(1.1);
+    transition: all 1s linear;
+}
+.boxes{
+    width:70%;
+    height:150px;
+    box-shadow:0px 0px 10px 10px gray;
+    transform: translate(250px);
+    transform:translatex(250px);
+    border-radius: 10px;
+}
+a:hover{
+text-decoration: 2px solid black underline;
+color: black;
+}
+.boxes{
+  
+   
+    box-shadow: 0px 0px 10px 10px gray;
+    border-radius: 15px;
+  
+}
+/* @media  120px,200px {
+    .boxes{
+        width: 30%;
+    }
+} */
+
+.box1{
+    margin-left: 50px;
+    color: rgb(58, 177, 224);
+}
+.box2{
+    margin-left: 100px;
+    color: rgb(58, 177, 224);
+}
+.box3{
+    margin-left: 130px;
+    color: rgb(58, 177, 224);
+}
+.box4{
+    margin-left: 150px;
+    color: rgb(58, 177, 224);
+}
+.box{
+    width: 100%;
+    height: 350px;
+    margin-top: 50px;
+    background-image: url(../pic/homepic.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.button{
+    font-size: 20px;
+    margin-left: 100px;
+    background-color: rgb(8, 8, 97);
+    border-radius: 5px;
+    color: white;
+    margin-bottom: 50px;
+}
+.button:hover{
+cursor: pointer;
+background-color: rgb(74, 165, 165);
+}
+.homelink{
+    background-color:rgb(241, 227, 227);
+    border: 2px solid  white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size:30px; 
+    padding-top: 5px; 
+    padding-bottom: 5px;
+}
+.homelink:hover{
+    background-color: bisque;
+}
+
+.footer{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(1, 1, 46);
+    margin-top: 50px;
+    color: white;
+}
+/* gallery page start */
+.box{
+    margin-top: 0px;
+    width: 100%;
+    height: 500px;
+    background: url(../pic/gallerybackground.png);
+    filter: grayscale(50%);
+   padding-left: 80px;
+     padding-top: 150px;
+
+}
+/* gallery page end */
+
+
+/* story page start */
+.image{
+     margin-top: 0px;
+    width: 100%;
+    height: 500px;
+    background: url(../pic/gallerybackground.png);
+    filter: grayscale(50%);
+   padding-left: 80px;
+     padding-top: 150px;
+
+}
+/* story page end */
