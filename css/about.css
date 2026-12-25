@@ -1,3 +1,4 @@
+/* history page start */
 .image{
     width: 100%;
     height: 400px;
@@ -6,3 +7,86 @@
     background-repeat: no-repeat;
     background-size: cover;
 }
+/* history page end */
+
+/* hazards page start */
+.hazards{
+    width: 100%;
+    height: 400px;
+    background:url(../pic/history.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* hazards page end */
+
+/* records page start */
+
+.records{
+    width: 100%;
+    height: 400px;
+    background:url(../pic/history.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#main{
+    color:darkcyan;
+    font-weight: bold;
+   
+}
+#card{
+    background-color:aliceblue;
+}
+
+/* records page end */
+/* guidlines page start */
+.guidelines{
+    width: 100%;
+    height: 400px;
+    background:url(../pic/history.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* sheltering page end */
+
+.sheltering{
+    width: 100%;
+    height: 400px;
+    background:url(../pic/history.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* sheltering page end */
+
+/* techniques page end */
+
+.techniques{
+    width: 100%;
+    height: 400px;
+    background:url(../pic/history.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* techniques page end */
+
+/* type page end */
+
+.type{
+    width: 100%;
+    height: 400px;
+    background:url(../pic/history.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* type page end */

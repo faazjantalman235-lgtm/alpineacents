@@ -25,7 +25,7 @@ document.write(`
     <div class="card">
    <div class="card-body">
     <h6 class="card-title text-info">${card[i][0]}</h6>
-    <h5 class="card-text">${card[i][1]}</h5>
+    <h5 class="card-text"style="font-weight:bold;">${card[i][1]}</h5>
     <p class="card-text">${card[i][2]}</p>
 
     
