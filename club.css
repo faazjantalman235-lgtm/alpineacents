@@ -1,0 +1,22 @@
+#card1{
+    background-color:aliceblue;
+}
+#main{
+    font-weight: bold;
+    color:darkcyan;
+    margin-left: 15px;
+    margin-top: 10px;
+}
+.map-box{
+    background: linear-gradient(135deg);
+    border-radius: 12px;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    font-size: 20px;
+    background-color: grey;
+}
