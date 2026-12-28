@@ -80,7 +80,7 @@ document.write(`
 </div>
 </div>
 `)}
-document.write(`<div></div>`)
+document.write(`</div></div>`)
 
 
 
