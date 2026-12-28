@@ -56,7 +56,13 @@ let card=[
     pic:"pic/gallerycard8.jpg"
 }
 ]
+alert(Swal.fire({ 
+  title: "gallery page!",
+  text: "conforms your gallery page open!",
+  icon: "success"
+}));
 document.write(`
+
     <div class='container'>
     <div class='row'>
     `)
@@ -75,3 +81,6 @@ document.write(`
 </div>
 `)}
 document.write(`<div></div>`)
+
+
+
