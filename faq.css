@@ -1,0 +1,13 @@
+#main{
+    text-align: left;
+    width: 600px;
+    margin: 15px auto;
+    font-size: 20px;
+    margin-top: 20px;
+    background-color:aquamarine;
+   
+}
+#arrow{
+    cursor: pointer;
+    font-weight: bold;
+}
