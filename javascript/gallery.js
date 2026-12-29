@@ -63,7 +63,7 @@ alert(Swal.fire({
 }));
 document.write(`
 
-    <div class='container'>
+    <div class='container' >
     <div class='row'>
     `)
     for(i=0;i<card.length;i++){
@@ -80,7 +80,7 @@ document.write(`
 </div>
 </div>
 `)}
-document.write(`<div></div>`)
+document.write(`</div></div>`)
 
 
 
